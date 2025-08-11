@@ -272,7 +272,7 @@ const App = () => {
                   </p>
                   <div className="flex gap-4 mt-4">
                     <a 
-                      href="https://your-zombie-battle-demo-url.com" 
+                      href="https://github.com/ayanaaaa10/zombie-game" 
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="inline-block px-4 py-2 border-2 border-pink-600 text-pink-600 font-semibold rounded-lg hover:bg-pink-600 hover:text-white transition-colors duration-300"
